@@ -35,11 +35,11 @@ export default function AddressStep() {
         <div className="form-group flex flex-col-mobile gap-4 mt-4">
           <div style={{ flex: '1' }}>
             <label className="form-label">{t('wizards.locationChange.address.nearestSlt1')}</label>
-            <input type="tel" className="form-control" placeholder={t('wizards.locationChange.address.notReq4g')} />
+            <input type="tel" className="form-control" placeholder={t('wizards.locationChange.address.notReq4g')} pattern="^[0-9]{10}$" title="Enter a valid 10-digit telephone number" />
           </div>
           <div style={{ flex: '1' }}>
             <label className="form-label">{t('wizards.locationChange.address.nearestSlt2')}</label>
-            <input type="tel" className="form-control" placeholder={t('wizards.locationChange.address.notReq4g')} />
+            <input type="tel" className="form-control" placeholder={t('wizards.locationChange.address.notReq4g')} pattern="^[0-9]{10}$" title="Enter a valid 10-digit telephone number" />
           </div>
         </div>
       </div>
@@ -53,7 +53,7 @@ export default function AddressStep() {
           <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>
             {t('wizards.locationChange.address.newBillingAddressNote')}
           </p>
-          <textarea className="form-control" rows="3"></textarea>
+          <textarea className="form-control" rows="3" required></textarea>
         </div>
 
         <div className="form-group mt-4">

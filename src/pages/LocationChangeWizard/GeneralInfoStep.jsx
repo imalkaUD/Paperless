@@ -11,7 +11,7 @@ export default function GeneralInfoStep() {
       <div className="form-group flex flex-col-mobile gap-4">
         <div style={{ flex: '1' }}>
           <label className="form-label">{t('wizards.locationChange.generalInfo.telephone')}</label>
-          <input type="tel" className="form-control" required />
+          <input type="tel" className="form-control" required pattern="^[0-9]{10}$" title="Enter a valid 10-digit telephone number" />
         </div>
         <div style={{ flex: '2' }}>
           <label className="form-label">{t('wizards.locationChange.generalInfo.legalOwner')}</label>
@@ -30,11 +30,11 @@ export default function GeneralInfoStep() {
         <div className="form-group flex flex-col-mobile gap-4 mt-4">
           <div style={{ flex: '1' }}>
             <label className="form-label">{t('wizards.locationChange.generalInfo.tel')}</label>
-            <input type="tel" className="form-control" required />
+            <input type="tel" className="form-control" required pattern="^[0-9]{10}$" title="Enter a valid 10-digit telephone number" />
           </div>
           <div style={{ flex: '1' }}>
             <label className="form-label">{t('wizards.locationChange.generalInfo.mobile')}</label>
-            <input type="tel" className="form-control" />
+            <input type="tel" className="form-control" pattern="^[0-9]{10}$" title="Enter a valid 10-digit mobile number" />
           </div>
         </div>
 
@@ -45,7 +45,7 @@ export default function GeneralInfoStep() {
           </div>
           <div style={{ flex: '1' }}>
             <label className="form-label">{t('wizards.locationChange.generalInfo.fax')}</label>
-            <input type="tel" className="form-control" />
+            <input type="tel" className="form-control" pattern="^[0-9]{10}$" title="Enter a valid 10-digit fax number" />
           </div>
         </div>
 
