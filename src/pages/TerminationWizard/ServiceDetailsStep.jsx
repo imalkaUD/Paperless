@@ -36,7 +36,7 @@ export default function ServiceDetailsStep() {
 
         <div className="form-group mt-4">
           <label className="form-label">{t('wizards.termination.serviceDetails.presentNumber')}</label>
-          <input type="tel" className="form-control" required />
+          <input type="tel" className="form-control" required pattern="^[0-9]{10}$" title="Enter a valid 10-digit telephone number" />
           <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginTop: '0.5rem' }}>
             {t('wizards.termination.serviceDetails.presentNumberNote')}
           </p>

@@ -19,7 +19,7 @@ export default function ContactDetailsStep() {
       <div className="form-group mt-4">
         <label className="form-label">{t('wizards.termination.contact.nicBrc')}</label>
         <div style={{ maxWidth: '400px' }}>
-          <input type="text" className="form-control" required />
+          <input type="text" className="form-control" required pattern="^([0-9]{9}[x|X|v|V]|[0-9]{12})$" title="Enter a valid Sri Lankan NIC (9 digits + V/X or 12 digits)" />
         </div>
       </div>
 
@@ -29,11 +29,11 @@ export default function ContactDetailsStep() {
         <div className="form-group flex flex-col-mobile gap-4">
           <div style={{ flex: '1' }}>
             <label className="form-label">{t('wizards.termination.contact.mobile')}</label>
-            <input type="tel" className="form-control" required />
+            <input type="tel" className="form-control" required pattern="^[0-9]{10}$" title="Enter a valid 10-digit mobile number" />
           </div>
           <div style={{ flex: '1' }}>
             <label className="form-label">{t('wizards.termination.contact.fixed')}</label>
-            <input type="tel" className="form-control" />
+            <input type="tel" className="form-control" pattern="^[0-9]{10}$" title="Enter a valid 10-digit telephone number" />
           </div>
         </div>
 
@@ -44,7 +44,7 @@ export default function ContactDetailsStep() {
           </div>
           <div style={{ flex: '1' }}>
             <label className="form-label">{t('wizards.termination.contact.fax')}</label>
-            <input type="tel" className="form-control" />
+            <input type="tel" className="form-control" pattern="^[0-9]{10}$" title="Enter a valid 10-digit fax number" />
           </div>
         </div>
       </div>
