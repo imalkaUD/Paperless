@@ -21,7 +21,7 @@ export default function CustomerDetailsStep() {
 
       <div className="form-group">
         <label className="form-label">{t('wizards.reconnection.customerInfo.fullName')}</label>
-        <input type="text" className="form-control" />
+        <input type="text" className="form-control" required />
       </div>
 
       <div className="form-group flex flex-col-mobile gap-4">
