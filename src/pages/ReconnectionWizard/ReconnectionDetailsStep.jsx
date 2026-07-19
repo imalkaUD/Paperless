@@ -12,7 +12,7 @@ export default function ReconnectionDetailsStep() {
         <label className="form-label" style={{ margin: 0, flexShrink: 0 }}>
           {t('wizards.reconnection.reconnectionDetails.disconnectedFrom')}
         </label>
-        <input type="date" className="form-control" style={{ flex: '1' }} />
+        <input type="date" className="form-control" style={{ flex: '1' }} required />
         <span style={{ padding: '0 0.5rem' }}>{t('wizards.reconnection.reconnectionDetails.disconnectedTo')}</span>
         <input type="date" className="form-control" style={{ flex: '1' }} />
       </div>
