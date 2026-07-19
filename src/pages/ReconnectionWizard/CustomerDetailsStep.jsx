@@ -31,7 +31,7 @@ export default function CustomerDetailsStep() {
         </div>
         <div style={{ flex: '1' }}>
           <label className="form-label">{t('wizards.reconnection.customerInfo.contactNo')}</label>
-          <input type="tel" className="form-control" />
+          <input type="tel" className="form-control" required pattern="^[0-9]{10}$" title="Enter a valid 10-digit mobile number" />
         </div>
       </div>
     </div>
