@@ -77,7 +77,7 @@ export default function ReconnectionDetailsStep() {
 
       <div className="form-group mt-4">
         <label className="form-label">{t('wizards.reconnection.reconnectionDetails.remarks')}</label>
-        <textarea className="form-control" rows="3"></textarea>
+        <textarea className="form-control" rows="3" maxLength="500"></textarea>
       </div>
 
     </div>
