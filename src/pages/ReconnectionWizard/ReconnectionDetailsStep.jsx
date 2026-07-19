@@ -21,7 +21,7 @@ export default function ReconnectionDetailsStep() {
         <label className="form-label" style={{ margin: 0 }}>
           {t('wizards.reconnection.reconnectionDetails.amountToPay')}
         </label>
-        <input type="text" className="form-control" style={{ maxWidth: '200px' }} />
+        <input type="text" className="form-control" style={{ maxWidth: '200px' }} required pattern="^[0-9]+(\.[0-9]{1,2})?$" title="Enter a valid amount" />
       </div>
 
       <h4 style={{ marginTop: '2rem', marginBottom: '1rem', color: 'var(--text-primary)' }}>
