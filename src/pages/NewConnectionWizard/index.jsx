@@ -52,10 +52,18 @@ export default function NewConnectionWizard() {
       <form onSubmit={currentStep === totalSteps ? handleSubmit : (e) => { e.preventDefault(); nextStep(); }}>
         
         <div style={{ minHeight: '300px', marginBottom: '2rem' }}>
-          {currentStep === 1 && <CustomerInfoStep />}
-          {currentStep === 2 && <ServiceInfoStep />}
-          {currentStep === 3 && <ConnectionPackageStep />}
-          {currentStep === 4 && <ValueAddedServicesStep />}
+          <div style={{ display: currentStep === 1 ? 'block' : 'none' }}>
+            <CustomerInfoStep />
+          </div>
+          <div style={{ display: currentStep === 2 ? 'block' : 'none' }}>
+            <ServiceInfoStep />
+          </div>
+          <div style={{ display: currentStep === 3 ? 'block' : 'none' }}>
+            <ConnectionPackageStep />
+          </div>
+          <div style={{ display: currentStep === 4 ? 'block' : 'none' }}>
+            <ValueAddedServicesStep />
+          </div>
         </div>
 
         <div style={{ display: 'flex', justifyContent: 'space-between', borderTop: '1px solid var(--border-color)', paddingTop: '1.5rem' }}>
@@ -63,7 +71,7 @@ export default function NewConnectionWizard() {
             {t('common.previous')}
           </button>
           {currentStep < totalSteps ? (
-            <button type="button" className="btn btn-primary" onClick={nextStep}>
+            <button type="submit" className="btn btn-primary">
               {t('common.nextStep')}
             </button>
           ) : (
