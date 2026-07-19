@@ -53,10 +53,18 @@ export default function LocationChangeWizard() {
       <form onSubmit={currentStep === totalSteps ? handleSubmit : (e) => { e.preventDefault(); nextStep(); }}>
         
         <div style={{ minHeight: '300px', marginBottom: '2rem' }}>
-          {currentStep === 1 && <GeneralInfoStep />}
-          {currentStep === 2 && <AddressStep />}
-          {currentStep === 3 && <PreferencesStep />}
-          {currentStep === 4 && <AgreementStep />}
+          <div style={{ display: currentStep === 1 ? 'block' : 'none' }}>
+            <GeneralInfoStep />
+          </div>
+          <div style={{ display: currentStep === 2 ? 'block' : 'none' }}>
+            <AddressStep />
+          </div>
+          <div style={{ display: currentStep === 3 ? 'block' : 'none' }}>
+            <PreferencesStep />
+          </div>
+          <div style={{ display: currentStep === 4 ? 'block' : 'none' }}>
+            <AgreementStep />
+          </div>
         </div>
 
         <div style={{ display: 'flex', justifyContent: 'space-between', borderTop: '1px solid var(--border-color)', paddingTop: '1.5rem' }}>
@@ -64,7 +72,7 @@ export default function LocationChangeWizard() {
             {t('common.previous')}
           </button>
           {currentStep < totalSteps ? (
-            <button type="button" className="btn btn-primary" onClick={nextStep}>
+            <button type="submit" className="btn btn-primary">
               {t('common.nextStep')}
             </button>
           ) : (
