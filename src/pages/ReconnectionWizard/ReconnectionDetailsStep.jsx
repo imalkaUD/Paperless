@@ -14,7 +14,7 @@ export default function ReconnectionDetailsStep() {
         </label>
         <input type="date" className="form-control" style={{ flex: '1' }} required />
         <span style={{ padding: '0 0.5rem' }}>{t('wizards.reconnection.reconnectionDetails.disconnectedTo')}</span>
-        <input type="date" className="form-control" style={{ flex: '1' }} />
+        <input type="date" className="form-control" style={{ flex: '1' }} required />
       </div>
 
       <div className="form-group flex gap-4 items-center">
