@@ -27,7 +27,7 @@ export default function CustomerDetailsStep() {
       <div className="form-group flex flex-col-mobile gap-4">
         <div style={{ flex: '1' }}>
           <label className="form-label">{t('wizards.reconnection.customerInfo.nicBrc')}</label>
-          <input type="text" className="form-control" />
+          <input type="text" className="form-control" required pattern="^([0-9]{9}[x|X|v|V]|[0-9]{12})$" title="Enter a valid Sri Lankan NIC (9 digits + V/X or 12 digits)" />
         </div>
         <div style={{ flex: '1' }}>
           <label className="form-label">{t('wizards.reconnection.customerInfo.contactNo')}</label>
